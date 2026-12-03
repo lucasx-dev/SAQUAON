@@ -57,7 +57,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenMerchantModal }) => {
           <div className="relative flex justify-center lg:justify-end">
             <div className="relative w-full max-w-[480px] aspect-[4/5] bg-white p-3 sm:p-4 shadow-xs border border-[#EAE5D9]">
               <img 
-                src="./public/praiaitaunawsl.jpg" 
+                src="/praiaitaunawsl.jpg"
                 alt="Surfista em Saquarema" 
                 className="w-full h-full object-cover grayscale-[15%] contrast-110"
               />
